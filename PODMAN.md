@@ -1,6 +1,6 @@
 # Docker / Podman
 
-Multi-stage build: `golang:1.27.5-alpine` builder compiles a static Go binary, which runs in an `alpine:3.24` runtime image.
+Multi-stage build: `golang:1.27.5-alpine` builder compiles a static Go binary, which runs in an `alpine:3.25` runtime image.
 
 **Note:** We prefer `podman` for local development. All commands below use `podman`, but you can use `docker` as an alias if needed. The CI/CD pipeline uses Docker for production builds.
 

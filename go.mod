@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/bwmarrin/discordgo v0.29.0
-	github.com/go-sql-driver/mysql v1.10.1
+	github.com/go-sql-driver/mysql v1.11.0
 )
 
 require (
